@@ -1,2 +1,2 @@
 Welcome to the vulpix wiki!
-![](http://vk.com/photo59190355_426181145)
+![](https://pp.vk.me/c630724/v630724355/42320/nHNRAvak2_k.jpg)
